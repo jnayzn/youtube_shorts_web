@@ -1,0 +1,23 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+    <h1>Abonnements</h1>
+
+    <div class="card">
+        <h2>Free</h2>
+        <p>3 vidéos / jour</p>
+        <p>0 €</p>
+    </div>
+
+    <div class="card pro">
+        <h2>Pro</h2>
+        <p>Vidéos illimitées</p>
+        <p>9.99 € / mois</p>
+
+        <form action="/create-checkout-session" method="post">
+            <button>Passer Pro</button>
+        </form>
+    </div>
+
+    <a href="/dashboard">Retour dashboard</a>
+</div>

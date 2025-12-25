@@ -1,0 +1,32 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+  <h1>Admin Panel</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Email</th>
+        <th>Abonnement</th>
+        <th>Vidéos aujourd’hui</th>
+        <th>Admin</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {% for u in users %}
+      <tr>
+        <td>{{ u.id }}</td>
+        <td>{{ u.email }}</td>
+        <td>{{ u.subscription }}</td>
+        <td>{{ u.daily_count }}</td>
+        <td>{{ "✔️" if u.is_admin else "—" }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <br>
+  <a href="{{ url_for('dashboard') }}">← Retour dashboard</a>
+</div>

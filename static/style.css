@@ -1,0 +1,143 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER GLOBAL */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    background: #141414;
+    border-radius: 16px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+}
+
+/* TITRES */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* INPUTS */
+input {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* BOUTONS */
+button {
+    margin-top: 10px;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: #ff0050;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #e60045;
+}
+
+/* LIENS */
+a {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+    color: #00c3ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* DASHBOARD */
+.dashboard-info {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.dashboard-info p {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* BADGES ABONNEMENT */
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* COULEURS DES ABONNEMENTS */
+.badge.free {
+    background: #444;
+}
+
+.badge.pro {
+    background: #007bff;
+}
+
+.badge.premium {
+    background: linear-gradient(135deg, #ff0050, #ff9900);
+}
+
+/* ERREURS */
+.error {
+    margin-top: 15px;
+    text-align: center;
+    color: #ff6b6b;
+    font-weight: 500;
+}
+
+/* BOUTON DÉCONNEXION */
+.logout {
+    margin-top: 20px;
+    display: block;
+    text-align: center;
+    color: #ff6b6b;
+}
+.admin-link {
+  color: #00d2ff;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.admin-badge {
+  color: #00ff88;
+  font-size: 14px;
+}

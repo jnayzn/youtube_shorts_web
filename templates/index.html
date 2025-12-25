@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube → Clips 30s</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>YouTube → Clips 30s</h1>
+
+    <form method="post">
+        <input type="text" name="url" placeholder="URL YouTube" required>
+        <button type="submit">Générer</button>
+    </form>
+
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+
+    {% if clips %}
+        <ul>
+            {% for clip in clips %}
+                <li>
+                    <a href="/clips/{{ clip }}">{{ clip }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+<a href="/dashboard" style="
+    position:absolute;
+    top:20px;
+    right:20px;
+    color:white;
+">
+    Dashboard
+</a>
+
+</body>
+</html>

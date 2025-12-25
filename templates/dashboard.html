@@ -1,0 +1,47 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+    <h1>Dashboard</h1>
+
+    <div class="dashboard-info">
+        <p><strong>Email :</strong> {{ user.email }}</p>
+        <p>
+            Abonnement :
+            <span class="badge {{ user.subscription }}">
+                {{ user.subscription|capitalize }}
+            </span>
+        </p>
+    </div>
+
+    {% if user.subscription == "free" %}
+        <p style="text-align:center;">Limite : 3 vidéos / jour</p>
+    {% elif user.subscription == "pro" %}
+        <p style="text-align:center;">Clips illimités</p>
+    {% elif user.subscription == "premium" %}
+        <p style="text-align:center;">Tout + priorité</p>
+    {% endif %}
+
+    <a class="logout" href="/logout">Déconnexion</a>
+</div>
+<a href="/app" style="
+    display:block;
+    margin-top:20px;
+    padding:12px;
+    background:#ff0050;
+    color:white;
+    text-align:center;
+    border-radius:8px;
+    text-decoration:none;
+">
+    Accéder au générateur
+
+</a>
+<a href="/pricing" class="btn">Voir les abonnements</a>
+{% if user.is_admin %}
+<a href="/admin">Admin Panel</a>
+{% endif %}
+{% if user.is_admin %}
+  <span class="admin-badge">Admin</span>
+  <a href="/admin" class="admin-link">Admin Panel</a>
+{% endif %}
+
